@@ -2,6 +2,10 @@
 # xAI
 DOMAIN-SUFFIX,grok.com
 DOMAIN-SUFFIX,x.ai
+# xAI / Cursor sign-in domains: https://docs.x.ai/x-subscription/sign-in-domains
+DOMAIN-SUFFIX,spacex.ai
+DOMAIN-SUFFIX,grokusercontent.com
+DOMAIN-SUFFIX,grokipedia.com
 # Gemini APIs, AI Studio and NotebookLM
 DOMAIN-SUFFIX,gemini.google
 DOMAIN-SUFFIX,aistudio.google.com
@@ -24,3 +28,6 @@ DOMAIN-SUFFIX,cursorapi.com
 DOMAIN-SUFFIX,cursorvm.com
 # Perplexity
 DOMAIN-SUFFIX,perplexity.ai
+# Verified redirects to perplexity.ai; also in v2fly provider data.
+DOMAIN-SUFFIX,perplexity.com
+DOMAIN-SUFFIX,pplx.ai
